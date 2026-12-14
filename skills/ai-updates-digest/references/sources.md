@@ -10,10 +10,13 @@
 - 読み方: 一覧の一番古い日付が期間の始まりより新しければ、まだ続きがある(1ページ約11件)。次のページを読むか、`site:claude.com/resources/articles` を期間の機能名・月で検索して補う。期間の始まりまで届いたかを「読めた範囲」に書く。
 - 落とし穴: 2026-10-08 の「Dashboards / Motion」と「Docs・Slides・Design のベータ終了・全プラン展開」は、ここにしか載らず Release notes にもブログ一覧にも出なかった。この一覧を飛ばすと同じ見落としが起きる。
 
-### 2. Claude Help Center の Release notes
-- URL: https://support.claude.com/en/articles/12138966-release-notes
-- 中身: Claudeアプリ(チャット・Cowork・モバイル・連携)、モデル、API の主要な発表を日付つきで載せる。
-- 落とし穴: 全部は載らない(上の Dashboards / Motion の例)。日付は「その項目の発表日」で、その後の変化は別の日付・別の記事に書かれる。
+### 2. Claude Changelog(旧 Help Center の Release notes)
+- URL: https://claude.com/changelog/rss.xml(RSS。まずこれを読む)
+- 一覧ページ: https://claude.com/changelog(古い分は `?page=2`・`?page=3` … で遡る)
+- 2026-12 に、Help Center の Release notes(support.claude.com/en/articles/12138966-release-notes)は claude.com/changelog への転送(302)になった(2026-12-15 に確認)。旧 URL を開いても転送されるが、開くサイトを減らすため新しい URL を直接開く。
+- 中身: Claudeアプリ(チャット・Cowork・モバイル・連携)、Claude Code、モデル、API の主要な発表を日付つきで載せる。週ごとの小さな変更は「Also shipped this week」の1件にまとまる。
+- 読み方: RSS は1件ごとに題名・リンク・公開日時(`pubDate`、GMT)があり、日付で絞りやすい。ただし直近の約40件(約10日分)しか入らない。一番古い `pubDate` が期間の始まりより新しければ、一覧ページを `?page=2` から順に読み、期間の始まりの日付まで届いたかを「読めた範囲」に書く。一覧ページの日付は「Dec 14」(今年)・「Dec 9, 2026」の2つの書き方が混ざる。`.md` 版は無い(404)。
+- 落とし穴: 全部は載らない(1 の Dashboards / Motion の例)。日付は「その項目の発表日」で、その後の変化は別の日付・別の記事に書かれる。
 
 ### 3. Claude Platform の Release notes
 - URL: https://platform.claude.com/docs/en/release-notes/overview
@@ -74,7 +77,7 @@
    ```
    python scripts/claude_code_releases.py --since S --until U ; python scripts/desktop_releases.py --since S --until U
    ```
-2. **公式は4つのサイトだけ開く。** `claude.com`(1・3b・5b)、`support.claude.com`(2)、`platform.claude.com`(3)、`www.anthropic.com`(4)。`claude.dev/blog` は 1 の一覧に出るので、1 に無かった記事を確かめるときだけ開く。
+2. **公式は3つのサイトだけ開く。** `claude.com`(1・2・3b・5b)、`platform.claude.com`(3)、`www.anthropic.com`(4)。`claude.dev/blog` は 1 の一覧に出るので、1 に無かった記事を確かめるときだけ開く。
 3. **見落としチェック(X・Releasebot・報道)は検索結果で済ませる。** WebSearch の結果(タイトルと抜粋)で候補を拾うところまでにし、記事ページは開かない。開くのは、公式で裏が取れなかった候補を 🟡 にするために本文が要るときだけ。そのときも候補を全部洗い出してから、必要な記事だけまとめて開く。
 4. **同じページを2回開かない。** 長いページの続きは offset で読む(同じサイトなので確認は増えない)。
 
@@ -84,7 +87,7 @@
 
 | 情報源 | 状態 | 読めた範囲 | 件数 |
 |---|---|---|---|
-| Help Center Release notes | 開けた | 全期間 | 3 |
+| Claude Changelog(RSS) | 開けた | 12/14〜12/05(期間をカバー) | 3 |
 | Platform Release notes | 開けた(2回に分けて取得) | 10/10〜10/01(期間をカバー) | 6 |
 | Claude Code CHANGELOG + npm | スクリプトで取得 | 2.1.289〜2.1.296 | 8バージョン |
 | Claude Desktop Changelog | スクリプトで取得 | v2.26454.2〜v2.37337.1 | 5バージョン |

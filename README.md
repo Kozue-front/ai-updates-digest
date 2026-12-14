@@ -91,7 +91,7 @@ cp -r skills/ai-updates-digest .claude/skills/
 
 - **Web 検索とページ取得**:情報源を回るのに使います。
 - **コード実行(あると良い)**:同梱のスクリプトで、Claude Code とデスクトップアプリの更新の抽出とレポートの組み立てをします。使えない環境では、skill の手順に書いた手作業の方法に切り替わります。
-- **ネットワーク**:スクリプトは `registry.npmjs.org`、`raw.githubusercontent.com`、`claude.com` にアクセスします。ページを開くのは主に `claude.com`、`support.claude.com`、`platform.claude.com`、`www.anthropic.com` の4つです。
+- **ネットワーク**:スクリプトは `registry.npmjs.org`、`raw.githubusercontent.com`、`claude.com` にアクセスします。ページを開くのは主に `claude.com`、`platform.claude.com`、`www.anthropic.com` の3つです(「Claude診断」は `support.claude.com` も開きます)。
 
 ## 中身
 

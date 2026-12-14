@@ -42,7 +42,7 @@
   "claims": [],
   "missed_ids": [],
   "searched": [
-    {"source": "Help Center Release notes", "url": "https://support.claude.com/en/articles/12138966-release-notes", "status": "開けた", "range": "全期間", "count": "3"}
+    {"source": "Claude Changelog", "url": "https://claude.com/changelog/rss.xml", "status": "開けた", "range": "12/14〜12/05", "count": "3"}
   ]
 }
 ```

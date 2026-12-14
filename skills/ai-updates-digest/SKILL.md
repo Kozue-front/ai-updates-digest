@@ -45,7 +45,7 @@ Claude / Anthropic の更新情報を集め、1件ずつ裏を取って「確度
 
 **Claude Code** は `scripts/claude_code_releases.py` を実行すると、npm の公開日時(公式の公開記録)とCHANGELOGを突き合わせて期間内のバージョンだけを出してくれる。**Claude Desktop(デスクトップアプリ)** は `scripts/desktop_releases.py` で、公式の Desktop Changelog から期間内のバージョンを出す。デスクトップアプリの変更は Release notes にも Claude Code の CHANGELOG にも出ないことが多く、ここを飛ばすとアプリの更新を丸ごと見落とす。2本は1回のコマンドで続けて実行する。コード実行が使えない・ネットワークで弾かれた場合は、`references/sources.md` の手動手順に従う。
 
-**開くサイトはできるだけ少なくする。** 環境によっては、サイトを開くたびに「このサイトを見に行っていいか」の確認が出るため。公式は4つのサイト(claude.com / support.claude.com / platform.claude.com / www.anthropic.com)だけを開き、見落としチェックは検索結果(タイトルと抜粋)で候補を拾うところまでにする。報道の記事ページは、公式で裏が取れなかった候補を 🟡 にするのに本文が要るときだけ開く。詳しくは `references/sources.md` の「開くサイトの数を減らす」。
+**開くサイトはできるだけ少なくする。** 環境によっては、サイトを開くたびに「このサイトを見に行っていいか」の確認が出るため。公式は3つのサイト(claude.com / platform.claude.com / www.anthropic.com)だけを開き、見落としチェックは検索結果(タイトルと抜粋)で候補を拾うところまでにする。報道の記事ページは、公式で裏が取れなかった候補を 🟡 にするのに本文が要るときだけ開く。詳しくは `references/sources.md` の「開くサイトの数を減らす」。
 
 ### 2. 候補を1件ずつ裏取りする
 
