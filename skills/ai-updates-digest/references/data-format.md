@@ -7,7 +7,7 @@
 
 ```json
 {
-  "title": "Claudeアプデ 2026-10-04〜10-10",
+  "title": "Claudeアプデ(最新)",
   "mode": "collect",
   "period": {"from": "2026-10-04", "to": "2026-10-10"},
   "generated_at": "2026-10-10",
